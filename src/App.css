@@ -1,0 +1,8 @@
+.App {
+  min-height: 100vh;
+  position: relative;
+}
+
+main {
+  padding-top: 80px;
+}

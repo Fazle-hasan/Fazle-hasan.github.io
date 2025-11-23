@@ -1,0 +1,93 @@
+.skills {
+  padding: 5rem 0;
+  background: var(--primary-bg);
+}
+
+.skills .container > div {
+  margin-bottom: 4rem;
+}
+
+.skills h2 {
+  font-size: 2.5rem;
+  color: var(--text-light);
+  margin-bottom: 2rem;
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+.skills hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent-color), transparent);
+  margin-bottom: 2rem;
+}
+
+.skill-item {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: rgba(17, 34, 64, 0.3);
+  border-radius: 8px;
+  border-left: 4px solid var(--accent-color);
+}
+
+.skill-item strong {
+  color: var(--accent-color);
+  font-size: 1.1rem;
+  margin-right: 0.5rem;
+}
+
+.skills ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skills li {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background: rgba(17, 34, 64, 0.3);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+}
+
+.skills li:hover {
+  background: rgba(17, 34, 64, 0.5);
+  border-left-color: var(--accent-color);
+  transform: translateX(10px);
+}
+
+.skills li strong {
+  color: var(--text-light);
+  font-size: 1.1rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.skills li p {
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.awards-section ul,
+.certifications-section ul {
+  display: grid;
+  gap: 1rem;
+}
+
+.certifications-section li {
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .skills {
+    padding: 3rem 0;
+  }
+
+  .skills h2 {
+    font-size: 2rem;
+  }
+
+  .skill-item {
+    padding: 0.8rem;
+  }
+}

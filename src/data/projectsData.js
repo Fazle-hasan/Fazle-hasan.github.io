@@ -1,0 +1,93 @@
+export const projectsData = [
+  {
+    id: 1,
+    title: 'Companion AI',
+    image: '/images/companionai.jfif',
+    description: 'An agentic AI-powered chatbot designed to engage in meaningful, context-aware conversations by leveraging agents and Retrieval-Augmented Generation (RAG) pipelines. Built using LangGraph as the core framework, it orchestrates multi-agent workflows for complex reasoning and dynamic task execution. The system integrates LangChain for memory and tool management, along with tools like Ollama for local language model inference, enabling accurate, personalized, and responsive interactions suitable for a wide range of use cases.',
+    github: 'https://github.com/Fazle-hasan/CompanionAI',
+  },
+  {
+    id: 2,
+    title: 'Plant Disease Detection System',
+    image: '/images/plant.png',
+    description: 'A research-driven plant disease detection system using Convolutional Neural Networks (CNNs) to classify leaves as healthy or diseased. Evaluated across 8–10 model architectures, the final design employs five convolutional and max-pooling layers with two fully connected layers, achieving 95.5% accuracy. The system generalizes well on unseen data and provides treatment recommendations, showcasing its potential as an AI-powered solution for precision agriculture and early plant health diagnostics.',
+    github: 'https://github.com/Fazle-hasan/Plant_Disease_Detection_System',
+  },
+  {
+    id: 3,
+    title: 'Gov AI',
+    images: ['/images/gov1.png', '/images/gov2.png'],
+    description: 'Built a government-focused AI chatbot that provides accurate, real-time answers related to public schemes and services. Implemented guardrails to reduce hallucinations, added profanity filtering, and optimized queries to enhance performance and relevance.',
+  },
+  {
+    id: 4,
+    title: 'Pehenawa AI',
+    image: '/images/Fast_paligemma_gif.gif',
+    description: 'Fine-tuned a multimodal model to answer queries about traditional Indian attires based on image inputs. Enabled fashion recommendation and visual understanding capabilities by integrating image and text features for accurate responses.',
+  },
+  {
+    id: 5,
+    title: 'Object Measurement Using OpenCV',
+    image: '/images/mesure.jpg',
+    description: 'The entire project is built to measure the dimensions of any object like a Book, USB, Phone, etc. by using OpenCV and Aruco Marker in a very simple and easy manner. The project is divided into two parts: First, we detect the object using several CNNs and after that, we use canny edge detection techniques by OpenCV for measuring the dimension of an object.',
+    github: 'https://github.com/Fazle-hasan/Object-Measurement-using-OpenCV',
+  },
+  {
+    id: 6,
+    title: 'Short Straddle on BankNifty',
+    image: '/images/trad.jpg',
+    description: 'It is a trading bot that trades in the stock market, we retrieve real-time data from Alice blue brokerage house using the API and after getting the data first we apply some filtering on the data then our model trades in the stock market.',
+    github: 'https://github.com/Fazle-hasan/Short_Straddle_BankNifty',
+  },
+  {
+    id: 7,
+    title: 'Bulk Message Sender Using Image',
+    image: '/images/msg.png',
+    description: 'An OCR-powered automation system that extracts phone numbers from images using Optical Character Recognition (OCR) techniques and automatically sends WhatsApp messages to the extracted numbers. The system leverages the Selenium library to handle WhatsApp Web automation, enabling seamless communication without manual intervention. This project demonstrates the integration of image processing with browser automation for efficient and scalable messaging workflows.',
+  },
+  {
+    id: 8,
+    title: 'Motor Cycle Helmet Detection',
+    image: '/images/hel.jpg',
+    description: 'A computer vision-based system designed to detect whether a bike rider is wearing a helmet or not. If a rider is found without a helmet, the system captures a photograph, extracts the bike\'s number plate using OCR techniques, and stores the information in an SQL database for further processing, such as sending a warning message. This project combines real-time object detection with automated data extraction and storage to support traffic safety enforcement.',
+  },
+];
+
+export const skills = {
+  languages: 'C, Python',
+  generativeAI: 'Ollama, GPT (OpenAI and Azure OpenAI), LangChain, LlamaIndex, Hugging Face (Transformers)',
+  technologies: 'FastAPI, AWS, Git, Docker basics, Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, Amazon Alexa Skills, Algorithmic Trading',
+  database: 'Qdrant, MySQL',
+};
+
+export const awards = [
+  {
+    title: 'Spotlight Award',
+    organization: 'Jio, Navi Mumbai',
+    year: '2024',
+  },
+  {
+    title: 'Copyright for "Smart Health Care Support for Patient Monitoring Using Machine Learning"',
+    organization: 'COE High Performance Computing GHRCE, Nagpur',
+    year: '2023',
+  },
+];
+
+export const certifications = [
+  'LLM Zoomcamp Certification - DataTalks.Club, Online',
+  'AWS Cloud Technical Essentials - Amazon Web Services, Online',
+  'Generative AI with Large Language Models - DeepLearning.AI, Online',
+  'Crash Course on Python - Google, Online',
+  'Career Edge - Knockdown the Lockdown - TCS iON, Online',
+  'Introduction to Deep Learning in Python - DataCamp, Online',
+  'Advanced Deep Learning with Keras - DataCamp, Online',
+  'Python Deep Learning Track - DataCamp, Online',
+];
+
+export const contactInfo = {
+  address: 'Mominpura, Nagpur, Maharashtra, India',
+  phone: '9168921472',
+  email: 'fazlehasan110@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/fazle-hasan/',
+  github: 'https://github.com/Fazle-hasan',
+};
