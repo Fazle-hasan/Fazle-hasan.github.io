@@ -1,0 +1,36 @@
+{
+  "name": "fazle-hasan.github.io",
+  "version": "1.0.0",
+  "description": "Fazle Hasan Portfolio - React-based showcase of AI, Computer Vision, and NLP projects",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fazle-hasan/Fazle-hasan.github.io.git"
+  },
+  "keywords": [
+    "portfolio",
+    "react",
+    "generative-ai",
+    "computer-vision",
+    "nlp"
+  ],
+  "author": "Fazle Hasan",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Fazle-hasan/Fazle-hasan.github.io/issues"
+  },
+  "homepage": "https://github.com/Fazle-hasan/Fazle-hasan.github.io#readme",
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "vite": "^7.2.4"
+  }
+}
